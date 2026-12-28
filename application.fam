@@ -7,7 +7,7 @@ App(
     fap_category="Tools",
     fap_version="0.1",
     fap_icon="icon.png",
-    fap_description="TODO",
+    fap_description="Input the current state of and generate a solution for the 3x3x3 cube.",
     fap_author="@Tyl3rA",
     fap_weburl="https://github.com/Tyl3rA/3x3-Cube-Solver/",
 )
