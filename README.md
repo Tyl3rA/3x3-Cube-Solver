@@ -14,3 +14,5 @@ Each letter represents a face of the cube.
 - D (Down)
 
 A standalone letter means turn that face 90 degrees clockwise, a letter followed by a ' symbol means 90 degrees counter-clockwise, and a letter followed by a 2 means a 180 degree turn.
+
+More details and an interactive move viewer can be found <a href="https://solvethecube.com/notation">here</a>.
