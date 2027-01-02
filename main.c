@@ -659,7 +659,7 @@ typedef struct {
 } App;
 
 static const char* const face_names[6] = {"Front", "Right", "Back", "Left", "Up", "Down"};
-static const char* const face_hints[6] = {"W center on top", "W center on top", "W center on top", "W center on top", "G center on bottom", "G center on top"};
+static const char* const face_hints[6] = {"G center front, W center top", "R center front, W center top", "O center front, W center top", "G center front, W center top", "W center front, G center bottom", "Y center front, G center top"};
 
 static const char* error_text(CubeError error) {
     switch(error) {
